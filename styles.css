@@ -1,0 +1,847 @@
+/* NHS England HTM learning notes
+   Quiet study page. Not an official NHS property; no nhs.uk lockup.
+*/
+
+:root {
+  --paper: #F3F2EE;
+  --panel: #FAF9F6;
+  --ink: #1C1B18;
+  --muted: #534F49;
+  --line: #D4CFC4;
+  --link: #2A3F36;
+  --link-hover: #1A2A24;
+  --focus: #2A3F36;
+  --official-rule: #3A4340;
+  --official-tint: #F1F0EB;
+  --overlay-rule: #4A3C4E;
+  --overlay-tint: #F4F0F3;
+  --practice-rule: #7A5530;
+  --practice-tint: #F6F0E6;
+  --cta-fill: #24332E;
+  --cta-text: #F3F2EE;
+  --badge-bg: #EEEAE1;
+  --header-bg: #F3F2EE;
+  --header-h: 0px; /* set not needed; scroll-margin handles sticky */
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-practice: "PingFang TC", "Noto Sans CJK TC", "Noto Sans TC", "Source Han Sans TC", "Noto Sans CJK HK", system-ui, sans-serif;
+
+  --body-size: 1.0625rem; /* 17px */
+  --lh: 1.6;
+  --measure: 42rem;
+  --rule: 3px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--body-size);
+  line-height: var(--lh);
+  text-rendering: optimizeLegibility;
+}
+
+img, svg, video { max-width: 100%; height: auto; }
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+a:hover:not(.cta):not(.skip) { color: var(--link-hover); }
+a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  z-index: 20;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+}
+.skip:hover, .skip:focus { top: 0.5rem; color: var(--paper); }
+
+/* ----- Header ----- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--line);
+  padding: 0.55rem 1rem 0.6rem;
+}
+.site-header-inner {
+  max-width: calc(var(--measure) + 4rem);
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--ink);
+  text-decoration: none;
+  max-width: 16.5rem;
+}
+.wordmark:hover { color: var(--ink); text-decoration: underline; }
+.badge-preview {
+  flex: none;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  background: var(--badge-bg);
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  line-height: 1.2;
+  align-self: flex-start;
+}
+.header-context {
+  max-width: calc(var(--measure) + 4rem);
+  margin: 0.35rem auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.85rem;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.25rem 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.back-link:hover { text-decoration: underline; }
+.location-label {
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+/* ----- Jump nav ----- */
+.jump {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  padding: 0 1rem;
+}
+.jump-inner {
+  max-width: calc(var(--measure) + 4rem);
+  margin: 0 auto;
+}
+.jump details summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 650;
+  font-size: 0.9375rem;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.jump details summary::-webkit-details-marker { display: none; }
+.jump details summary::after {
+  content: "▾";
+  color: var(--muted);
+  font-weight: 400;
+}
+.jump details[open] summary::after { content: "▴"; }
+/* Do not set display on the list while <details> is closed — that
+   forces the links to show even when the disclosure looks shut. */
+.jump-mobile[open] ul {
+  list-style: none;
+  margin: 0 0 0.65rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.2rem 0.55rem;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 550;
+  border-radius: 4px;
+}
+.jump-mobile[open] a {
+  display: flex;
+  width: 100%;
+}
+.jump a:hover { background: var(--badge-bg); text-decoration: underline; }
+
+.jump-desktop { display: none; }
+
+@media (min-width: 880px) {
+  .wordmark { max-width: none; font-size: 1.125rem; }
+  .jump-mobile { display: none; }
+  .jump-desktop {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.1rem;
+    list-style: none;
+    margin: 0.2rem 0 0.35rem;
+    padding: 0;
+  }
+}
+
+/* ----- Main / footer ----- */
+main {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 1.15rem 1rem 3rem;
+}
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem 1rem 2.5rem;
+}
+.site-footer-inner {
+  max-width: var(--measure);
+  margin: 0 auto;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.site-footer-inner p { margin: 0 0 0.6rem; }
+.site-footer-inner p:last-child { margin-bottom: 0; }
+
+h1, h2, h3, h4 {
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: pretty;
+}
+h1 {
+  font-size: 1.75rem;
+  margin: 0 0 0.75rem;
+}
+h2 {
+  font-size: 1.4rem;
+  margin: 2.15rem 0 0.7rem;
+  padding-top: 0.15rem;
+  scroll-margin-top: 7.5rem;
+}
+h3 {
+  font-size: 1.125rem;
+  margin: 1.4rem 0 0.5rem;
+  scroll-margin-top: 7.5rem;
+}
+h4 {
+  font-size: 1rem;
+  margin: 1.1rem 0 0.4rem;
+  scroll-margin-top: 7.5rem;
+}
+p { margin: 0 0 0.85rem; }
+p:last-child, .voice-body p:last-child, dd p:last-child { margin-bottom: 0; }
+
+ul, ol { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+li { margin: 0 0 0.35rem; }
+li:last-child { margin-bottom: 0; }
+
+hr, .eyeline {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1.75rem 0;
+}
+
+/* Wrap long official URLs; do not split ordinary words or apostrophes */
+main, .stack-entry, .voice-body, .stack-record, dd, li, p {
+  overflow-wrap: break-word;
+}
+a[href^="http"], .stack-record a, dd a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* ----- Voices ----- */
+.voice {
+  margin: 1.05rem 0;
+  padding: 0.7rem 0.8rem 0.85rem 0.9rem;
+  background: var(--official-tint);
+  border-left: var(--rule) solid var(--official-rule);
+  border-radius: 0 4px 4px 0;
+}
+.voice-label {
+  margin: 0 0 0.15rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--official-rule);
+  line-height: 1.35;
+}
+.voice-cite {
+  margin: 0 0 0.55rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.voice-body { margin: 0; }
+.voice-body > :last-child { margin-bottom: 0; }
+
+.voice--overlay {
+  background: var(--overlay-tint);
+  border-left: 6px double var(--overlay-rule);
+  padding-left: 0.95rem;
+}
+.voice--overlay > .voice-label { color: var(--overlay-rule); }
+
+.voice--practice {
+  background: var(--practice-tint);
+  border-left: var(--rule) dashed var(--practice-rule);
+  font-family: var(--font-practice);
+  line-break: strict;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+ .voice .stack-entry {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.voice .stack-entry:last-child { border-bottom: 0; padding-bottom: 0.15rem; }
+.voice--practice > .voice-label {
+  color: var(--practice-rule);
+  font-family: var(--font-practice);
+  word-break: keep-all;
+}
+.voice--practice .voice-body,
+.voice--practice p,
+.voice--practice li {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-break: strict;
+}
+
+/* Official tables re-presented as stacked rows, still document-like */
+.stack-list { margin: 0.85rem 0 1.1rem; display: grid; gap: 0.7rem; }
+.stack-entry {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.8rem 0.85rem 0.85rem;
+}
+.stack-entry > .stack-title {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.stack-entry dl {
+  margin: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+.stack-entry dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  margin: 0 0 0.1rem;
+  line-height: 1.35;
+}
+.stack-entry dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+ .status {
+  display: inline;
+  font-weight: 650;
+}
+.stack-record {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+section[id],
+#start-with-htm-00,
+#maps-and-index,
+#where-to-find-it {
+  scroll-margin-top: 7.5rem;
+}
+
+/* Path / maps entry points */
+.path-block {
+  margin: 1.15rem 0 1.35rem;
+  padding: 0.95rem 1rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 6px;
+}
+.path-block h2,
+.path-kicker + h2 {
+  margin-top: 0;
+}
+.path-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  margin: 0.35rem 0 0;
+  background: var(--cta-fill);
+  color: var(--cta-text);
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 0.975rem;
+  border-radius: 6px;
+}
+.cta:hover, .cta:focus-visible { color: var(--cta-text); background: #1A2420; text-decoration: none; }
+.cta:focus-visible { outline-color: var(--ink); outline-offset: 3px; }
+
+.map-list { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+.map-list li {
+  margin: 0;
+  border-top: 1px solid var(--line);
+  padding: 0.7rem 0;
+}
+.map-list li:last-child { border-bottom: 1px solid var(--line); }
+.map-list a.row-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  min-height: 44px;
+  text-decoration: none;
+  color: inherit;
+  padding: 0.15rem 0;
+}
+.map-list a.row-link:hover .row-title { text-decoration: underline; }
+.row-title { font-weight: 700; }
+.row-meta { font-size: 0.875rem; color: var(--muted); }
+
+.find-list { list-style: none; padding: 0; margin: 0.4rem 0 1rem; }
+.find-list li {
+  margin: 0;
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--line);
+}
+.find-list li:last-child { border-bottom: 1px solid var(--line); }
+.find-list .row-title { display: block; }
+.find-list a { text-decoration: none; }
+.find-list a:hover { text-decoration: underline; }
+
+/* Retrieval answers */
+.answers-box {
+  margin: 0.75rem 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  padding: 0.15rem 0.85rem 0.15rem;
+}
+.answers-box summary {
+  cursor: pointer;
+  font-weight: 650;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+.answers-box summary::-webkit-details-marker { display: none; }
+.answers-box[open] { padding-bottom: 0.9rem; }
+.answers-box .answers-body { margin-top: 0.4rem; padding-top: 0.5rem; border-top: 1px solid var(--line); }
+
+/* Map page lede */
+.map-lede {
+  margin: 0 0 1.1rem;
+  padding: 0.75rem 0 0.15rem;
+}
+.map-lede .status-line { font-weight: 650; margin-bottom: 0.5rem; }
+
+/* Document-like official table (desktop can stay stacked; cleaner on all widths) */
+.verb { font-variant: normal; font-weight: 650; }
+
+.lede-muted {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 880px) {
+  main, .site-footer-inner { padding-left: 1.5rem; padding-right: 1.5rem; }
+  h1 { font-size: 2rem; }
+  h2 { scroll-margin-top: 6.5rem; }
+  h3, h4 { scroll-margin-top: 6.5rem; }
+}
+
+@media (max-width: 359px) {
+  .wordmark { font-size: 0.95rem; max-width: 14.5rem; }
+  h1 { font-size: 1.5rem; }
+  main { padding-left: 0.85rem; padding-right: 0.85rem; }
+  .site-header { padding: 0.45rem 0.85rem 0.5rem; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ----- v2: Study summary (not a fourth official/practice voice) ----- */
+/* Quiet frame + label only. No left rule (those belong to Official / overlay / practice). */
+.study-summary {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.85rem 0.8rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 0;
+  scroll-margin-top: 7.5rem;
+}
+.study-summary-label {
+  margin: 0 0 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.study-summary .study-summary-body > :last-child { margin-bottom: 0; }
+.study-summary .study-zh {
+  font-family: var(--font-practice);
+  word-break: keep-all;
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+/* Wording reserved for Beatrice’s update — not public copy, not a design essay. */
+.wording-pending {
+  min-height: 0;
+}
+.wording-pending[data-pending="beatrice"]:empty {
+  display: none;
+}
+
+/* First-screen path: no “Start here” kicker */
+.path-block {
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+}
+.path-kicker { display: none; }
+
+/* ----- Official (HTM) study figures ----- */
+/* ----- Official figures (v3): complete in-page + fullscreen zoom ----- */
+.figure-block {
+  margin: 1.25rem 0 1.5rem;
+  scroll-margin-top: 7.5rem;
+}
+.figure-fit {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0 0.35rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  border-radius: 0;
+  text-align: left;
+}
+.figure-fit:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.figure-fit-img,
+.figure-fit svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+/* Do not use inner sideways scroll as the primary mobile view. */
+.figure-scroll,
+.figure-matrix-wrap {
+  overflow: visible;
+  width: 100%;
+}
+.figure-caption {
+  margin: 0.35rem 0 0;
+  padding-top: 0.45rem;
+  border-top: 1px solid #236A63;
+  /* #2A7A72 on official tint #F1F0EB was 4.46:1; this darker teal is 5.55:1 (AA). */
+  color: #236A63;
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+.figure-open-ctrl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  margin: 0.15rem 0 0;
+  padding: 0.25rem 0.15rem;
+  border: 0;
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.figure-open-ctrl:hover { color: var(--link-hover); }
+.figure-open-ctrl:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Desktop: Official frame may be wider than the text measure so the
+   complete in-page figure is comfortable, still inside the label + rule. */
+@media (min-width: 1100px) {
+  .figure-block .voice--official {
+    width: min(70rem, calc(100vw - 4rem));
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Fullscreen figure dialog */
+.figure-dialog {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  /* Paint the inset frame (from 880px up) so page chrome cannot
+     read through the padding gutter. Backdrop click still hits
+     the dialog itself. */
+  background: rgba(28, 27, 24, 0.96);
+  z-index: 40;
+}
+.figure-dialog::backdrop {
+  background: rgba(28, 27, 24, 0.96);
+}
+.figure-dialog.is-open-fallback {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: block;
+  background: rgba(28, 27, 24, 0.92);
+}
+.figure-dialog-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+}
+.figure-dialog-bar {
+  flex: none;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.35rem 0.65rem;
+  align-items: center;
+  padding: 0.4rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.figure-dialog-title {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  min-width: 0;
+}
+.figure-dialog-close {
+  grid-column: 2;
+  grid-row: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.figure-dialog-close:hover { background: var(--badge-bg); }
+.figure-dialog-close:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.figure-dialog-tools {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+}
+.figure-dialog-tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 650;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.figure-dialog-tools button:hover { background: var(--badge-bg); }
+.figure-dialog-tools button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.figure-dialog-tools button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.figure-zoom-viewport {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: grab;
+  position: relative;
+  background: var(--paper);
+}
+.figure-zoom-viewport:active { cursor: grabbing; }
+.figure-zoom-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+  width: var(--natural-w, 1020px);
+}
+.figure-dialog .figure-zoom-canvas img,
+.figure-dialog .figure-zoom-canvas svg {
+  display: block;
+  width: var(--natural-w, 1020px);
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* Study typography (restored from v2; do not shorten copy) */
+.study-heading {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.4rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.study-subhead {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin: 0.65rem 0 0.28rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.study-summary-body p { margin: 0 0 0.48rem; }
+.study-summary-body ul { margin: 0.1rem 0 0.45rem; padding-left: 1.15rem; }
+.study-summary-body li { margin: 0 0 0.22rem; }
+.study-break { height: 0.3rem; }
+
+/* Lock page scroll and browser pinch-zoom while a figure dialog is open. */
+html.figure-dialog-open,
+body.figure-dialog-open {
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+.figure-dialog,
+.figure-dialog-panel {
+  touch-action: none;
+  overscroll-behavior: none;
+}
+
+/* Zoom in / out / Reset are a pointer / desktop fallback, not phone chrome.
+   Hide on 320–430 and on any coarse pointer (phone landscape can be >430).
+   Show from 880px when a fine pointer with hover is the primary input. */
+@media (max-width: 879px) {
+  .figure-dialog-tools { display: none; }
+}
+@media (pointer: coarse) {
+  .figure-dialog-tools { display: none; }
+}
+@media (min-width: 880px) and (hover: hover) and (pointer: fine) {
+  .figure-dialog-tools { display: flex; }
+}
+
+/* On wider viewports, inset the dialog so a click on the dimmed
+   backdrop (the <dialog> itself) can close it. On 320–430 the dialog
+   is edge-to-edge; Close and Escape remain the close methods. */
+@media (min-width: 880px) {
+  .figure-dialog {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .site-header { padding: 0.35rem 0.85rem; }
+  .header-context { margin-top: 0.2rem; }
+  .jump { padding: 0 0.85rem; }
+  main { padding-left: 0.85rem; padding-right: 0.85rem; }
+  h1, h2, h3, h4, .study-summary, .figure-block { scroll-margin-top: 6.25rem; }
+  .study-summary { padding: 0.55rem 0.7rem 0.65rem; margin-bottom: 0.75rem; }
+  .study-summary-body p { margin: 0 0 0.4rem; }
+  .path-block { margin-bottom: 0.85rem; }
+}
