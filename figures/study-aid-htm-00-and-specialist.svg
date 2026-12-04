@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 440" width="1020" height="440" role="img" aria-labelledby="sa1-title sa1-desc">
+  <title id="sa1-title">Study aid: HTM 00 and specialist HTMs</title>
+  <desc id="sa1-desc">Study aid, not an official HTM figure. Two side-by-side panels with no connecting arrows. Left: HTM 00, 2014 edition — general principles, key policies, governance, generic role model. Right: example specialist HTMs only — HTM 03-01 Specialised ventilation for healthcare premises, HTM 02-01 Medical gas pipeline systems, HTM 04-01 Safe water in healthcare premises.</desc>
+  <style>
+    .frame { fill: #FAF9F6; stroke: #D9D4C8; stroke-width: 1.5; }
+    .label { fill: #534F49; font-family: system-ui, -apple-system, "PingFang TC", "Noto Sans CJK TC", sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; }
+    .heading { fill: #1C1B18; font-family: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Noto Sans CJK TC", sans-serif; font-size: 18px; font-weight: 700; }
+    .sub { fill: #534F49; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; font-weight: 650; }
+    .item { fill: #1C1B18; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; font-weight: 500; }
+    .note { fill: #534F49; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; font-weight: 500; }
+    .div { stroke: #D9D4C8; stroke-width: 1.5; }
+  </style>
+  <rect width="1020" height="440" fill="#F3F2EE"/>
+  <text class="label" x="28" y="28">STUDY AID</text>
+
+  <rect class="frame" x="28" y="48" width="464" height="368" rx="0"/>
+  <text class="heading" x="52" y="92">HTM 00: Policies and principles</text>
+  <text class="heading" x="52" y="118">of healthcare engineering</text>
+  <text class="sub" x="52" y="150">2014 edition</text>
+  <text class="item" x="52" y="198">general principles</text>
+  <text class="item" x="52" y="232">key policies</text>
+  <text class="item" x="52" y="266">governance</text>
+  <text class="item" x="52" y="300">generic role model</text>
+
+  <line class="div" x1="510" y1="48" x2="510" y2="416"/>
+
+  <rect class="frame" x="528" y="48" width="464" height="368" rx="0"/>
+  <text class="heading" x="552" y="92">Specialist HTMs</text>
+  <text class="note" x="552" y="122">examples only, not a full catalogue</text>
+  <text class="item" x="552" y="176">HTM 03-01: Specialised ventilation</text>
+  <text class="item" x="552" y="202">for healthcare premises</text>
+  <text class="item" x="552" y="250">HTM 02-01: Medical gas pipeline</text>
+  <text class="item" x="552" y="276">systems</text>
+  <text class="item" x="552" y="324">HTM 04-01: Safe water in</text>
+  <text class="item" x="552" y="350">healthcare premises</text>
+</svg>

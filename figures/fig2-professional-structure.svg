@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" role="img" aria-labelledby="fig2-title fig2-desc">
+  <title id="fig2-title">Figure 2 Professional structure</title>
+  <desc id="fig2-desc">Official (HTM) study diagram of the 2014 professional structure. Five boxes. The official label Trust Senior Operational Manager is kept verbatim. Plain orthogonal lines, no arrowheads. Role titles in light type; description lines in dark type on the study-diagram fill, as on the official 2014 figure.</desc>
+  <defs>
+    <style>
+      .box { fill: #3D948B; stroke: #1C1B18; stroke-width: 2.75; }
+      .title { fill: #F3F2EE; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 19px; font-weight: 700; text-anchor: middle; }
+      .desc { fill: #1C1B18; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 15px; font-weight: 650; text-anchor: middle; }
+      .wire { fill: none; stroke: #1C1B18; stroke-width: 1.75; }
+    </style>
+  </defs>
+  <path class="wire" d="M470 108 V246"/>
+  <path class="wire" d="M470 348 V366"/>
+  <path class="wire" d="M272 196 H668"/>
+
+  <rect class="box" x="300" y="10" width="340" height="98" rx="3" ry="3"/>
+  <text class="title" x="470" y="34">Designated Person</text>
+  <text class="desc" x="470" y="56">Appointed senior executive</text>
+  <text class="desc" x="470" y="74">(board level) with assigned</text>
+  <text class="desc" x="470" y="92">responsibility for service</text>
+
+  <rect class="box" x="40" y="146" width="232" height="100" rx="3" ry="3"/>
+  <text class="title" x="156" y="170">Authorising Engineer</text>
+  <text class="desc" x="156" y="192">Appointed independent</text>
+  <text class="desc" x="156" y="210">professional engineer</text>
+  <text class="desc" x="156" y="228">(specific to service)</text>
+
+  <rect class="box" x="668" y="146" width="232" height="100" rx="3" ry="3"/>
+  <text class="title" x="784" y="168">Trust Senior Operational</text>
+  <text class="title" x="784" y="186">Manager</text>
+  <text class="desc" x="784" y="208">Informed client/intelligent</text>
+  <text class="desc" x="784" y="226">customer</text>
+
+  <rect class="box" x="300" y="246" width="340" height="102" rx="3" ry="3"/>
+  <text class="title" x="470" y="270">Authorised Person</text>
+  <text class="desc" x="470" y="292">Appointed qualified</text>
+  <text class="desc" x="470" y="310">technical engineer</text>
+  <text class="desc" x="470" y="328">(specific to service)</text>
+
+  <rect class="box" x="300" y="366" width="340" height="102" rx="3" ry="3"/>
+  <text class="title" x="470" y="390">Competent Person</text>
+  <text class="desc" x="470" y="412">Assessed and qualified</text>
+  <text class="desc" x="470" y="430">craftsperson</text>
+  <text class="desc" x="470" y="448">(specific to service)</text>
+</svg>

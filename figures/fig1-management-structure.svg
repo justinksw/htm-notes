@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 430" role="img" aria-labelledby="fig1-title fig1-desc">
+  <title id="fig1-title">Figure 1 Management structure</title>
+  <desc id="fig1-desc">Official (HTM) study diagram of the 2014 management structure. Six boxes, top to bottom, joined by plain orthogonal lines without arrowheads.</desc>
+  <defs>
+    <style>
+      .box { fill: #2A7A72; stroke: #1C1B18; stroke-width: 1.25; }
+      .label { fill: #F3F2EE; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 15px; text-anchor: middle; }
+      .label-sm { fill: #F3F2EE; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 14px; text-anchor: middle; }
+      .wire { fill: none; stroke: #1C1B18; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <path class="wire" d="M200 82 V140"/>
+  <path class="wire" d="M650 82 V140"/>
+  <path class="wire" d="M310 169 H540"/>
+  <path class="wire" d="M425 169 V248"/>
+  <path class="wire" d="M650 198 V340"/>
+  <path class="wire" d="M530 277 H895 V340"/>
+
+  <rect class="box" x="160" y="12" width="540" height="70" rx="12" ry="12"/>
+  <text class="label" x="430" y="36">Healthcare organisation board of directors:</text>
+  <text class="label-sm" x="430" y="54">• Accountable officer (for designated service)</text>
+  <text class="label-sm" x="430" y="70">• Executive and non-executive members</text>
+
+  <rect class="box" x="90" y="140" width="220" height="58" rx="12" ry="12"/>
+  <text class="label-sm" x="200" y="164">External independent</text>
+  <text class="label-sm" x="200" y="182">professional support</text>
+
+  <rect class="box" x="540" y="140" width="220" height="58" rx="12" ry="12"/>
+  <text class="label-sm" x="650" y="164">Senior estates &amp;</text>
+  <text class="label-sm" x="650" y="182">facilities officer</text>
+
+  <rect class="box" x="315" y="248" width="220" height="58" rx="12" ry="12"/>
+  <text class="label-sm" x="425" y="272">Appointed qualified</text>
+  <text class="label-sm" x="425" y="290">technical staff</text>
+
+  <rect class="box" x="540" y="340" width="220" height="58" rx="12" ry="12"/>
+  <text class="label-sm" x="650" y="364">Competent</text>
+  <text class="label-sm" x="650" y="382">technical staff</text>
+
+  <rect class="box" x="790" y="340" width="210" height="58" rx="12" ry="12"/>
+  <text class="label-sm" x="895" y="364">Assessed support</text>
+  <text class="label-sm" x="895" y="382">staff (safety)</text>
+</svg>

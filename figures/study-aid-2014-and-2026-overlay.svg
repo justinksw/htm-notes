@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 720" width="1020" height="720" role="img" aria-labelledby="sa4-title sa4-desc">
+  <title id="sa4-title">Study aid: 2014 HTM 00 and 2026 official overlay</title>
+  <desc id="sa4-desc">Study aid, not an official HTM figure. Two side-by-side panels with a divider and no arrow implying the 2026 letter is printed in the 2014 PDF. Left: still-published HTM 00, 2014 edition; Figures 1 and 2 as published in 2014; no national AE register on these figures. Right: official overlay letter Authorising engineers – national register and certification, PRN02414, 15 April 2026; IHEEM Registered Authorising Engineer certification; central IHEEM AE Register; three-year transition to 15 April 2029; new AE appointments should be made, where available, from the IHEEM register; at the end of the transition only registered AEs will be eligible for appointment to work on NHS infrastructure; IHEEM has said the requirement will be reflected in the new release of HTM 00 which is currently being finalised.</desc>
+  <style>
+    .frame { fill: #FAF9F6; stroke: #D9D4C8; stroke-width: 1.5; }
+    .frame-overlay { fill: #F7F4F7; stroke: #D9D4C8; stroke-width: 1.5; }
+    .label { fill: #534F49; font-family: system-ui, -apple-system, "PingFang TC", "Noto Sans CJK TC", sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; }
+    .heading { fill: #1C1B18; font-family: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Noto Sans CJK TC", sans-serif; font-size: 17px; font-weight: 700; }
+    .sub { fill: #534F49; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; font-weight: 650; }
+    .item { fill: #1C1B18; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14.5px; font-weight: 500; }
+    .div { stroke: #D9D4C8; stroke-width: 1.5; }
+  </style>
+  <rect width="1020" height="720" fill="#F3F2EE"/>
+  <text class="label" x="28" y="28">STUDY AID</text>
+
+  <rect class="frame" x="28" y="48" width="464" height="648" rx="0"/>
+  <text class="heading" x="52" y="92">HTM 00, 2014 edition</text>
+  <text class="sub" x="52" y="122">still-published edition</text>
+  <text class="item" x="52" y="170">Figures 1 and 2 as published</text>
+  <text class="item" x="52" y="196">in 2014</text>
+  <text class="item" x="52" y="244">no national AE register</text>
+  <text class="item" x="52" y="270">on these figures</text>
+
+  <line class="div" x1="510" y1="48" x2="510" y2="696"/>
+
+  <rect class="frame-overlay" x="528" y="48" width="464" height="648" rx="0"/>
+  <text class="heading" x="552" y="88">Authorising engineers –</text>
+  <text class="heading" x="552" y="112">national register and</text>
+  <text class="heading" x="552" y="136">certification</text>
+  <text class="sub" x="552" y="166">PRN02414 · 15 April 2026</text>
+  <text class="item" x="552" y="204">IHEEM Registered Authorising</text>
+  <text class="item" x="552" y="226">Engineer certification</text>
+  <text class="item" x="552" y="258">central IHEEM AE Register</text>
+  <text class="item" x="552" y="296">Transition: three years from</text>
+  <text class="item" x="552" y="318">15 April 2026, to 15 April 2029</text>
+  <text class="item" x="552" y="350">From the date of the letter: new</text>
+  <text class="item" x="552" y="372">AE appointments should be made,</text>
+  <text class="item" x="552" y="394">where available, from the IHEEM</text>
+  <text class="item" x="552" y="416">register</text>
+  <text class="item" x="552" y="448">At the end of the transition: only</text>
+  <text class="item" x="552" y="470">registered AEs will be eligible for</text>
+  <text class="item" x="552" y="492">appointment to work on NHS</text>
+  <text class="item" x="552" y="514">infrastructure</text>
+  <text class="item" x="552" y="546">IHEEM (15 April 2026): the requirement</text>
+  <text class="item" x="552" y="568">will be reflected in the new release of</text>
+  <text class="item" x="552" y="590">HTM 00 which is currently being</text>
+  <text class="item" x="552" y="612">finalised.</text>
+</svg>
