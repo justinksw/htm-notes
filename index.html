@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTM 00：Policies and principles of healthcare engineering</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="figures.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <p class="wordmark">NHS England HTM learning notes</p>
+    <span class="badge-preview">Preview</span>
+  </div>
+</header>
+<nav class="jump" aria-label="On this page">
+  <div class="jump-inner">
+    <details class="jump-mobile">
+      <summary>On this page</summary>
+      <ul>
+        <li><a href="#study-summary">Study summary</a></li>
+        <li><a href="#concept-specialist">HTM 00 與專科 HTM</a></li>
+        <li><a href="#concept-management">管理架構</a></li>
+        <li><a href="#concept-roles">專業角色</a></li>
+        <li><a href="#concept-ae-register">2026 年 Authorising Engineer 名冊</a></li>
+        <li><a href="#concept-matrix">評估矩陣</a></li>
+        <li><a href="#concept-maintenance">維修與偏離原則</a></li>
+        <li><a href="#references">參考</a></li>
+      </ul>
+    </details>
+    <ul class="jump-desktop">
+      <li><a href="#study-summary">Study summary</a></li>
+      <li><a href="#concept-specialist">HTM 00 與專科 HTM</a></li>
+      <li><a href="#concept-management">管理架構</a></li>
+      <li><a href="#concept-roles">專業角色</a></li>
+      <li><a href="#concept-ae-register">2026 年 Authorising Engineer 名冊</a></li>
+      <li><a href="#concept-matrix">評估矩陣</a></li>
+      <li><a href="#concept-maintenance">維修與偏離原則</a></li>
+      <li><a href="#references">參考</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<h1>HTM 00：Policies and principles of healthcare engineering</h1>
+
+<aside class="study-summary" id="study-summary" aria-labelledby="study-summary-label">
+  <p class="study-summary-label" id="study-summary-label">Study summary</p>
+  <p>HTM 00（2014 edition）是 healthcare building and engineering 的管治與政策基礎，不是 ventilation system 或 medical gas pipeline systems 的專科手冊。這是 NHS England 給英格蘭 healthcare estates 的指引，不是香港法例，也不能代替官方 PDF。</p>
+</aside>
+
+<section class="concept" id="concept-specialist" aria-labelledby="concept-specialist-title">
+  <div class="concept-head">
+    <span class="concept-num">01</span>
+    <h2 id="concept-specialist-title">HTM 00 與專科 HTM</h2>
+  </div>
+
+  <figure class="figure-block" id="schematic-specialist" data-figure-block data-dialog="schematic-specialist-dialog">
+    <aside class="voice voice--study-aid" aria-label="Study aid">
+      <p class="voice-label">Study aid</p>
+      <p class="schematic-name" id="schematic-specialist-caption">示意圖（study aid）：HTM 00 與專科 HTM</p>
+      <p>讀圖重點：HTM 00 講共通原則、管治和角色；ventilation、medical gas pipeline systems、safe water 等專科要求，在相應的專科 HTM 和適用的 NETB 裏。</p>
+      <button type="button" class="figure-fit" data-figure-open aria-haspopup="dialog" aria-controls="schematic-specialist-dialog" aria-labelledby="schematic-specialist-caption">
+        <img class="figure-fit-img" src="figures/study-aid-htm-00-and-specialist.svg" width="1020" height="440" alt="">
+      </button>
+      <button type="button" class="figure-open-ctrl" data-figure-open aria-haspopup="dialog" aria-controls="schematic-specialist-dialog">Open full schematic</button>
+    </aside>
+  </figure>
+  <dialog class="figure-dialog" id="schematic-specialist-dialog" aria-modal="true" aria-labelledby="schematic-specialist-dialog-title">
+    <div class="figure-dialog-panel">
+      <div class="figure-dialog-bar">
+        <h2 class="figure-dialog-title" id="schematic-specialist-dialog-title">示意圖（study aid）：HTM 00 與專科 HTM</h2>
+        <button type="button" class="figure-dialog-close" data-figure-close>Close</button>
+        <div class="figure-dialog-tools">
+          <button type="button" data-zoom-out>Zoom out</button>
+          <button type="button" data-zoom-in>Zoom in</button>
+          <button type="button" data-zoom-reset>Reset</button>
+        </div>
+      </div>
+      <div class="figure-zoom-viewport">
+        <div class="figure-zoom-canvas" data-natural-width="1020" data-natural-height="440" style="--natural-w: 1020px;">
+          <img src="figures/study-aid-htm-00-and-specialist.svg" width="1020" height="440" alt="">
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <p>HTM 00 處理 healthcare organisation 內所有 engineering services 共通的 general principles 和 key policies（para 2.3）。核心指引（包括 professional support）適用於所有 building engineering services，包括 HTM 沒有專冊涵蓋的 services，例如 steam、pressurised hot water and gas services（para 2.2）。</p>
+</section>
+
+<section class="concept" id="concept-management" aria-labelledby="concept-management-title">
+  <div class="concept-head">
+    <span class="concept-num">02</span>
+    <h2 id="concept-management-title">管理架構</h2>
+  </div>
+
+  <figure class="figure-block" id="figure-1" data-figure-block data-dialog="figure-1-dialog">
+    <aside class="voice voice--official" aria-label="Official (HTM)">
+      <p class="voice-label">Official (HTM)</p>
+      <p class="schematic-name">示意圖：Figure 1 Management structure（官方 2014 圖）</p>
+      <p>讀圖重點：最上面是 Healthcare organisation board of directors，下面是支援和技術人員。連線沒有箭頭。</p>
+      <button type="button" class="figure-fit" data-figure-open aria-haspopup="dialog" aria-controls="figure-1-dialog" aria-labelledby="figure-1-caption">
+        <img class="figure-fit-img" src="figures/fig1-management-structure.svg" width="1020" height="430" alt="">
+      </button>
+      <p class="figure-caption" id="figure-1-caption">Figure 1 Management structure</p>
+      <button type="button" class="figure-open-ctrl" data-figure-open aria-haspopup="dialog" aria-controls="figure-1-dialog">Open full figure</button>
+    </aside>
+  </figure>
+  <dialog class="figure-dialog" id="figure-1-dialog" aria-modal="true" aria-labelledby="figure-1-dialog-title">
+    <div class="figure-dialog-panel">
+      <div class="figure-dialog-bar">
+        <h2 class="figure-dialog-title" id="figure-1-dialog-title">Figure 1 Management structure</h2>
+        <button type="button" class="figure-dialog-close" data-figure-close>Close</button>
+        <div class="figure-dialog-tools">
+          <button type="button" data-zoom-out>Zoom out</button>
+          <button type="button" data-zoom-in>Zoom in</button>
+          <button type="button" data-zoom-reset>Reset</button>
+        </div>
+      </div>
+      <div class="figure-zoom-viewport">
+        <div class="figure-zoom-canvas" data-natural-width="1020" data-natural-height="430" style="--natural-w: 1020px;">
+          <img src="figures/fig1-management-structure.svg" width="1020" height="430" alt="">
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <p>責任，以及更具體的 duty of care，在 board of directors 及其支援架構（para 2.10）。</p>
+</section>
+
+<section class="concept" id="concept-roles" aria-labelledby="concept-roles-title">
+  <div class="concept-head">
+    <span class="concept-num">03</span>
+    <h2 id="concept-roles-title">專業角色</h2>
+  </div>
+
+  <figure class="figure-block" id="figure-2" data-figure-block data-dialog="figure-2-dialog">
+    <aside class="voice voice--official" aria-label="Official (HTM)">
+      <p class="voice-label">Official (HTM)</p>
+      <p class="schematic-name">示意圖：Figure 2 Professional structure（官方 2014 圖）</p>
+      <p>讀圖重點：五個專業角色的位置關係。連線沒有箭頭。正文 para 3.9 說明這幅圖不顯示 reporting routes；由各組織在自己的 operational policies 裏訂定。</p>
+      <button type="button" class="figure-fit" data-figure-open aria-haspopup="dialog" aria-controls="figure-2-dialog" aria-labelledby="figure-2-caption">
+        <img class="figure-fit-img" src="figures/fig2-professional-structure.svg" width="940" height="500" alt="">
+      </button>
+      <p class="figure-caption" id="figure-2-caption">Figure 2 Professional structure</p>
+      <button type="button" class="figure-open-ctrl" data-figure-open aria-haspopup="dialog" aria-controls="figure-2-dialog">Open full figure</button>
+    </aside>
+  </figure>
+  <dialog class="figure-dialog" id="figure-2-dialog" aria-modal="true" aria-labelledby="figure-2-dialog-title">
+    <div class="figure-dialog-panel">
+      <div class="figure-dialog-bar">
+        <h2 class="figure-dialog-title" id="figure-2-dialog-title">Figure 2 Professional structure</h2>
+        <button type="button" class="figure-dialog-close" data-figure-close>Close</button>
+        <div class="figure-dialog-tools">
+          <button type="button" data-zoom-out>Zoom out</button>
+          <button type="button" data-zoom-in>Zoom in</button>
+          <button type="button" data-zoom-reset>Reset</button>
+        </div>
+      </div>
+      <div class="figure-zoom-viewport">
+        <div class="figure-zoom-canvas" data-natural-width="940" data-natural-height="500" style="--natural-w: 940px;">
+          <img src="figures/fig2-professional-structure.svg" width="940" height="500" alt="">
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <ul>
+    <li><strong>Designated Person</strong>：組織與 professional support 之間的 senior management link；在 board level 提供 informed position（para 3.13）。</li>
+    <li><strong>Authorising Engineer</strong>：獨立的 professional adviser。會評估並建議 Authorised Person 的委任，監察 service，並向 Designated Person 提交 annual audit。特別是為了 audit，應保持獨立於 operational structure（para 3.16–3.17）。</li>
+    <li><strong>Trust Senior Operational Manager</strong>：官方 Figure 2 的寫法。正文稱 Senior Operational Manager。圖上的說明是 Informed client/intelligent customer。</li>
+    <li><strong>Authorised Person</strong>：該 specialist service 的主要 operational responsibility；由 Authorising Engineer 提名，由 healthcare organisation 委任；並負責建立和維持 Competent Person 的 validation（para 3.18–3.20）。</li>
+    <li><strong>Competent Person</strong>：提供 skilled installation and/or maintenance；由 Authorised Person 委任，或在 contractor 的情況下授權其工作；在 Authorised Person 的指示下工作（para 3.22）。</li>
+  </ul>
+  <p>不同 specialist services 的詳細角色會有差異，應跟隨相應的 HTM（para 3.23）。</p>
+</section>
+
+<section class="concept" id="concept-ae-register" aria-labelledby="concept-ae-register-title">
+  <div class="concept-head">
+    <span class="concept-num">04</span>
+    <h2 id="concept-ae-register-title">2026 年 Authorising Engineer 名冊</h2>
+  </div>
+
+  <figure class="figure-block" id="schematic-overlay" data-figure-block data-dialog="schematic-overlay-dialog">
+    <aside class="voice voice--study-aid" aria-label="Study aid">
+      <p class="voice-label">Study aid</p>
+      <p class="schematic-name" id="schematic-overlay-caption">示意圖（study aid）：2014 HTM 00 與 2026 official overlay</p>
+      <p>讀圖重點：2014 年的 Figure 1 和 Figure 2 沒有 national AE register。2026 年 4 月 15 日的官方信函（PRN02414）是 official overlay，不是 2014 年圖和條文的一部分。</p>
+      <button type="button" class="figure-fit" data-figure-open aria-haspopup="dialog" aria-controls="schematic-overlay-dialog" aria-labelledby="schematic-overlay-caption">
+        <img class="figure-fit-img" src="figures/study-aid-2014-and-2026-overlay.svg" width="1020" height="720" alt="">
+      </button>
+      <button type="button" class="figure-open-ctrl" data-figure-open aria-haspopup="dialog" aria-controls="schematic-overlay-dialog">Open full schematic</button>
+    </aside>
+  </figure>
+  <dialog class="figure-dialog" id="schematic-overlay-dialog" aria-modal="true" aria-labelledby="schematic-overlay-dialog-title">
+    <div class="figure-dialog-panel">
+      <div class="figure-dialog-bar">
+        <h2 class="figure-dialog-title" id="schematic-overlay-dialog-title">示意圖（study aid）：2014 HTM 00 與 2026 official overlay</h2>
+        <button type="button" class="figure-dialog-close" data-figure-close>Close</button>
+        <div class="figure-dialog-tools">
+          <button type="button" data-zoom-out>Zoom out</button>
+          <button type="button" data-zoom-in>Zoom in</button>
+          <button type="button" data-zoom-reset>Reset</button>
+        </div>
+      </div>
+      <div class="figure-zoom-viewport">
+        <div class="figure-zoom-canvas" data-natural-width="1020" data-natural-height="720" style="--natural-w: 1020px;">
+          <img src="figures/study-aid-2014-and-2026-overlay.svg" width="1020" height="720" alt="">
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <aside class="voice voice--overlay" aria-label="Official overlay">
+    <p class="voice-label">Official overlay</p>
+    <p>這封信引入 central register and certification，對象是在英格蘭 NHS infrastructure 工作的 Authorising Engineers，並寫明將「透過 HTM 00」要求取得 IHEEM Registered Authorising Engineer certification，以及列入 central IHEEM AE Register。過渡期由該信日期起計三年，至 2029 年 4 月 15 日。由該信日期起，新的 AE 委任在有人選時應從 IHEEM register 選取；到過渡期結束，只有已登記的 AE 才合資格獲委任在 NHS infrastructure 工作。</p>
+  </aside>
+  <p>已出版的 HTM 00 仍是 2014 edition。IHEEM 表示，這項要求會反映在正在定稿的新版 HTM 00。</p>
+</section>
+
+<section class="concept" id="concept-matrix" aria-labelledby="concept-matrix-title">
+  <div class="concept-head">
+    <span class="concept-num">05</span>
+    <h2 id="concept-matrix-title">評估矩陣</h2>
+  </div>
+
+  <figure class="figure-block" id="figure-3" data-figure-block data-dialog="figure-3-dialog">
+    <aside class="voice voice--official" aria-label="Official (HTM)">
+      <p class="voice-label">Official (HTM)</p>
+      <p class="schematic-name">示意圖：Figure 3 Evaluation matrix（官方 2014 圖）</p>
+      <p>讀圖重點：用 Probability 和 Effect 交叉評分。圖上沒有 colour key。</p>
+      <button type="button" class="figure-fit" data-figure-open aria-haspopup="dialog" aria-controls="figure-3-dialog" aria-labelledby="figure-3-caption">
+        <img class="figure-fit-img" src="figures/fig3-evaluation-matrix.svg" width="980" height="456" alt="">
+      </button>
+      <p class="figure-caption" id="figure-3-caption">Figure 3 Evaluation matrix</p>
+      <button type="button" class="figure-open-ctrl" data-figure-open aria-haspopup="dialog" aria-controls="figure-3-dialog">Open full figure</button>
+    </aside>
+  </figure>
+  <dialog class="figure-dialog" id="figure-3-dialog" aria-modal="true" aria-labelledby="figure-3-dialog-title">
+    <div class="figure-dialog-panel">
+      <div class="figure-dialog-bar">
+        <h2 class="figure-dialog-title" id="figure-3-dialog-title">Figure 3 Evaluation matrix</h2>
+        <button type="button" class="figure-dialog-close" data-figure-close>Close</button>
+        <div class="figure-dialog-tools">
+          <button type="button" data-zoom-out>Zoom out</button>
+          <button type="button" data-zoom-in>Zoom in</button>
+          <button type="button" data-zoom-reset>Reset</button>
+        </div>
+      </div>
+      <div class="figure-zoom-viewport">
+        <div class="figure-zoom-canvas" data-natural-width="980" data-natural-height="456" style="--natural-w: 980px;">
+          <img src="figures/fig3-evaluation-matrix.svg" width="980" height="456" alt="">
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <p>正文 para 5.47 說，兩條 scale 都由最低排到最高，用來對照事件發生的可能性和後果。</p>
+</section>
+
+<section class="concept" id="concept-maintenance" aria-labelledby="concept-maintenance-title">
+  <div class="concept-head">
+    <span class="concept-num">06</span>
+    <h2 id="concept-maintenance-title">維修與偏離原則</h2>
+  </div>
+  <ul>
+    <li>Healthcare organisations should not allow a backlog of maintenance tasks or requirements to develop（para 5.8）。</li>
+    <li>個別 maintenance activity 的實際頻率，應在運作期間決定並持續評估（para 5.9）。頻率取決於相關 British/European standards、manufacturers’ recommendations 和應用情況（para 5.11）。HTM 00 沒有專科 limits 表。</li>
+    <li>若不跟隨本指引的原則，組織 should 記錄如何以 equal and alternative means 達到期望（para 1.4）。</li>
+  </ul>
+</section>
+
+<section class="concept" id="references" aria-labelledby="references-title">
+  <h2 id="references-title">參考</h2>
+  <ul class="refs">
+    <li>NHS England publication page: <a href="https://www.england.nhs.uk/publication/building-engineering-in-the-health-sector-htm-00/">https://www.england.nhs.uk/publication/building-engineering-in-the-health-sector-htm-00/</a></li>
+    <li>Official PDF: <a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM_00.pdf">https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM_00.pdf</a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>NHS England HTM learning notes</p>
+  </div>
+</footer>
+</body>
+</html>
